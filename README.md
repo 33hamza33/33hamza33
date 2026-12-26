@@ -8,7 +8,7 @@ Cybersecurity student at Egypt-Japan University of Science and Technology (E-JUS
 
 | Project | What it does | Tools |
 |---|---|---|
-| TRIAD (capstone, team of five) | I built the log pipeline and the containment service. In our lab it blocked an address in 2.8 seconds and disabled an account in 5.8 seconds, both checked on the device. | Fluent Bit, Python, Docker, OPNsense, Active Directory |
+| [TRIAD](https://github.com/Yassinbassam11/TRIAD) (capstone, team of five) | I built the log pipeline and the containment service. In our lab it blocked an address in 2.8 seconds and disabled an account in 5.8 seconds, both checked on the device. | Fluent Bit, Python, Docker, OPNsense, Active Directory |
 | Bastion | A security assessment tool with 115 web checks and Windows log checks, with reports in English and Arabic. | Python |
 | [Real-time log analysis](https://github.com/33hamza33/Project3-Real-Time-Log-Analysis-SIEM) | A Wazuh lab with 13 custom rules, a firewall log decoder and five simulated attacks. | Wazuh, Docker, MITRE ATT&CK |
 | [Zeus detection lab](https://github.com/33hamza33/Project1-Zeus-Banking-Trojan-Detection) | 9 Suricata rules, 9 YARA rules and 6 Splunk correlation rules, tested with a safe emulator. | Suricata, Splunk, YARA |
@@ -16,7 +16,7 @@ Cybersecurity student at Egypt-Japan University of Science and Technology (E-JUS
 | [Intrusion detection](https://github.com/33hamza33/intrusion_detection) | A CNN and LSTM autoencoder trained on network traffic. | Python, TensorFlow |
 | Timetable generator | A constraint solver that schedules courses, rooms and instructors. | Python, Streamlit |
 
-TRIAD, Bastion and the timetable generator are private. I am happy to walk through them in an interview.
+Bastion and the timetable generator are private. I am happy to walk through them in an interview.
 
 ## Training
 
