@@ -2,7 +2,7 @@
 
 Cybersecurity student at Egypt-Japan University of Science and Technology (E-JUST), graduating in 2027. I work on the blue team side: collecting logs, detecting attacks and responding to them.
 
-**Open to SOC and blue team internships.** [LinkedIn](https://www.linkedin.com/in/hamza-tawfik-mousa) | [Email](mailto:Hamzamousa2027@gmail.com)
+**Open to SOC and blue team internships.** [Portfolio](https://33hamza33.github.io) | [LinkedIn](https://www.linkedin.com/in/hamza-tawfik-mousa) | [Email](mailto:Hamzamousa2027@gmail.com)
 
 ## Selected work
 
